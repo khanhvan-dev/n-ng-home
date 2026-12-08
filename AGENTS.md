@@ -32,3 +32,4 @@ use the editor.
 ## Project architecture
 
 - Keep shared property listing examples in `src/lib/listing-data.ts` so the homepage and `/tin-dang` display consistent demo content; this avoids duplicating listing facts across routes.
+- Keep `/dang-nhap` and `/dang-ky` on one shared auth-page presentation so account screens stay visually consistent.

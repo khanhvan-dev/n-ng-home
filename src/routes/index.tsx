@@ -104,7 +104,7 @@ function HomePage() {
             <a href="#lien-he" onClick={() => setMenuOpen(false)}>Liên hệ</a>
           </nav>
           <div className="site-header__actions">
-            <a className="login-link" href="#lien-he">Đăng nhập</a>
+            <Link className="login-link" to="/dang-nhap">Đăng nhập</Link>
             <Button asChild className="button-pill"><a href="#lien-he">Đăng tin <ArrowUpRight /></a></Button>
           </div>
           <Button

@@ -41,7 +41,7 @@ function ListingsPage() {
         <div className="site-header__inner page-shell">
           <Link className="brand" to="/"><span className="brand__mark"><span>⌂</span></span><span><strong>an cư</strong><small>ĐÀ NẴNG · NHÀ CỦA BẠN</small></span></Link>
           <nav className="main-nav" aria-label="Điều hướng chính"><Link to="/">Trang chủ</Link><Link to="/tin-dang" className="main-nav__active">Tin đăng</Link><Link to="/" hash="gioi-thieu">Giới thiệu</Link><Link to="/" hash="lien-he">Liên hệ</Link></nav>
-          <div className="site-header__actions"><Link className="login-link" to="/" hash="lien-he">Đăng nhập</Link><Button asChild className="button-pill"><Link to="/" hash="lien-he">Đăng tin <ArrowRight /></Link></Button></div>
+          <div className="site-header__actions"><Link className="login-link" to="/dang-nhap">Đăng nhập</Link><Button asChild className="button-pill"><Link to="/" hash="lien-he">Đăng tin <ArrowRight /></Link></Button></div>
         </div>
       </header>
       <section className="listings-page-hero"><div className="page-shell"><Link className="back-link" to="/"><ArrowLeft /> Về trang chủ</Link><span className="eyebrow">TÌM NƠI CHỐN PHÙ HỢP</span><h1>Những ngôi nhà<br /><em>đang chờ bạn.</em></h1><p>Khám phá không gian sống được chọn lọc tại Đà Nẵng.</p></div></section>
